@@ -65,7 +65,7 @@ toko-buku/
   ![Halaman Beranda](screenshot/index.jpeg)
 
 - Halaman Admin – Tab Buku  
-  ![Admin Buku](screenshot/admin-buku.jpeg)
+  ![Admin Buku](screenshot/admin_buku.jpeg)
 
 - Halaman Admin – Tab Penerbit  
-  ![Admin Penerbit](screenshot/admin-penerbit.jpeg)
+  ![Admin Penerbit](screenshot/admin_penerbit.jpeg)
